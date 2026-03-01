@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supercars Cinematic</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header class="navbar">
+  <div class="logo">SUPERCARS</div>
+  <nav>
+  <a href="#" class="open-menu">Racing</a>
+  <a href="#" class="open-menu">Sports Car</a>
+  <a href="#" class="open-menu">About Us</a>
+</nav>
+  
+</header>
+
+<!-- Overlay Menu -->
+<div class="mega-menu" id="megaMenu">
+
+  <!-- Left Panel -->
+  <div class="menu-left">
+
+    <div class="menu-close" id="closeMenu">✕</div>
+
+    <div class="menu-section">
+      <h4>RACING</h4>
+      <ul>
+        <li data-img="img/racing.jpg">Formula 1</li>
+        <li data-img="img/endurance.jpg">Endurance</li>
+        <li data-img="img/hypercar.jpg">Hypercar</li>
+        <li data-img="img/esports.jpg">Esports</li>
+      </ul>
+    </div>
+
+    <div class="menu-section">
+      <h4>SPORTS CARS</h4>
+      <ul>
+        <li data-img="img/model1.jpg">All Models</li>
+        <li data-img="img/model2.jpg">Your Ferrari</li>
+        <li data-img="img/model3.jpg">Dealers</li>
+      </ul>
+    </div>
+
+    <div class="menu-section">
+      <h4>ABOUT US</h4>
+      <ul>
+        <li data-img="img/about1.jpg">Corporate</li>
+        <li data-img="img/about2.jpg">News</li>
+        <li data-img="img/about3.jpg">History</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Right Image -->
+  <div class="menu-right">
+    <img src="img/default.jpg" id="menuImage">
+  </div>
+
+</div>
+
+<section class="section hero" id="lambo">
+ <video class="bg-video" autoplay muted loop playsinline>
+  <source src="assets/video/lambo.mp4" type="video/mp4">
+</video>
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+  <h1>LAMBORGHINI</h1>
+
+  <div class="hero-meta">
+    <span class="model">Aventador SVJ</span>
+    <span class="divider"></span>
+    <span class="spec">770 HP</span>
+    <span class="divider"></span>
+    <span class="spec">0–100 km/h in 2.8s</span>
+  </div>
+
+  <div class="cta">
+    DISCOVER
+  </div>
+</div>
+
+</section>
+  <!-- Ferrari -->
+ <section class="about-section">
+
+  <div class="about-container">
+
+    <div class="about-left">
+      <span class="section-label">ENGINEERED FOR SPEED</span>
+      <h2>Uncompromising Performance</h2>
+      <p>
+        The Aventador SVJ represents the pinnacle of Lamborghini engineering.
+        Extreme aerodynamics, lightweight carbon architecture and raw V12 power
+        combine to create a machine built for absolute dominance.
+      </p>
+      <div class="about-btn">EXPLORE MODEL</div>
+    </div>
+
+    <div class="about-right">
+      <img src="assets/images/car2.avif" alt="Car">
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- Bugatti -->
+ <section class="bugatti-slider">
+
+  <div class="bugatti-slide active">
+    <video muted playsinline preload="metadata">
+      <source src="assets/video/bugatti1.mp4" type="video/mp4">
+    </video>
+    <div class="bugatti-overlay"></div>
+    <div class="bugatti-content">
+      <h2>BUGATTI</h2>
+      <p>Engineered Beyond Limits</p>
+    </div>
+  </div>
+
+  <div class="bugatti-slide">
+    <video muted playsinline preload="metadata">
+      <source src="assets/video/bugatti2.mp4" type="video/mp4">
+    </video>
+    <div class="bugatti-overlay"></div>
+    <div class="bugatti-content">
+      <h2>W16 POWER</h2>
+      <p>1600 HP Precision</p>
+    </div>
+  </div>
+
+  <div class="bugatti-slide">
+    <video muted playsinline preload="metadata">
+      <source src="assets/video/bugatti3.mp4" type="video/mp4">
+    </video>
+    <div class="bugatti-overlay"></div>
+    <div class="bugatti-content">
+      <h2>MOLSHEIM</h2>
+      <p>Crafted For Perfection</p>
+    </div>
+  </div>
+
+</section>
+
+ <footer class="main-footer">
+
+  <!-- Newsletter -->
+  <div class="footer-newsletter">
+    <h2>Newsletter</h2>
+    <p>Stay up to date with the latest news from the world of Supercars.</p>
+    <button class="footer-btn">SUBSCRIBE</button>
+  </div>
+
+  <!-- Links -->
+  <div class="footer-links">
+
+    <div class="footer-col">
+      <div class="footer-title">RACING <span>+</span></div>
+      <div class="footer-content">
+        <a href="#">Scuderia</a>
+        <a href="#">GT Series</a>
+        <a href="#">Hypercar</a>
+        <a href="#">Esports</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-title">SPORTS CARS <span>+</span></div>
+      <div class="footer-content">
+        <a href="#">Range</a>
+        <a href="#">Configure</a>
+        <a href="#">Dealers</a>
+        <a href="#">Tech Info</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-title">COLLECTIONS <span>+</span></div>
+      <div class="footer-content">
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Collectibles</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-title">EXPERIENCES <span>+</span></div>
+      <div class="footer-content">
+        <a href="#">Museums</a>
+        <a href="#">World Events</a>
+        <a href="#">Corse Clienti</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-title">ABOUT US <span>+</span></div>
+      <div class="footer-content">
+        <a href="#">Corporate</a>
+        <a href="#">News</a>
+        <a href="#">History</a>
+        <a href="#">Join Us</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Social -->
+  <div class="footer-social">
+    <a href="#">FACEBOOK</a>
+    <a href="#">INSTAGRAM</a>
+    <a href="#">LINKEDIN</a>
+    <a href="#">YOUTUBE</a>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Supercars. All rights reserved.
+  </div>
+
+</footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
